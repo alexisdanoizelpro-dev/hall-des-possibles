@@ -258,7 +258,6 @@ function entrerDansLeHall(){
     setTimeout(() => {
 
         seuil.style.display = "none";
-        ouvrirBureau();
 
     }, 1600);
 
