@@ -251,10 +251,6 @@ pagesJaunes.addEventListener("click", () => {
    FRANCHIR LE SEUIL
    ========================================================== */
 
-const seuil = document.getElementById("seuil");
-
-seuil.addEventListener("click", entrerDansLeHall);
-
 function entrerDansLeHall(){
 
     seuil.style.backgroundImage = "url('porte-seuil-ouverte.png')";
@@ -262,6 +258,7 @@ function entrerDansLeHall(){
     setTimeout(() => {
 
         seuil.style.display = "none";
+        ouvrirBureau();
 
     }, 1600);
 
